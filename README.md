@@ -4,7 +4,10 @@ A course hub for **B.E. Mechanical Engineering, II Year / IV Semester**, at JJ C
 
 **Faculty:** Dr. Sreearravind M  
 **Course:** ME25C10 — Standards in Mechanical Engineering  
-**L–T–P–C:** 1–0–0–1
+**L–T–P–C:** 1–0–0–1  
+**Course type/category:** Theory; Engineering Science — Programme Core (ES (PC))  
+**Contact periods:** 1 per week  
+**Website:** [ME25C10 Course Hub](https://sreearravind.github.io/ME25C10_Standards-in-Mechanical-Engineering/index.html)
 
 > **Engineered for quality. Built on standards.**
 
@@ -24,6 +27,20 @@ The hub introduces students to standardization, conformity assessment and the en
 
 These are the seven syllabus topic groups, not separately designated official units.
 
+## Course outcomes and prescribed mapping
+
+| CO | Course outcome | PO mapping | PSO mapping |
+|---|---|---|---|
+| CO1 | Explain fundamental concepts of standardization, conformity assessment, BIS, ISO, engineering drawing standards, testing standards, management systems, and machinery safety standards. | — | — |
+| CO2 | Explain the roles, functions, and applications of national and international standards in engineering practice. | PO1 (2) | PSO2 (2) |
+| CO3 | Apply principles of standardization and conformity assessment to identify and use appropriate standards, codes, and certifications in engineering applications. | PO1 (2), PO2 (2) | PSO1 (2), PSO2 (2) |
+
+Mapping scale: 1 = Low; 2 = Medium; 3 = High.
+
+## Department outcomes
+
+The [course information page](https://sreearravind.github.io/ME25C10_Standards-in-Mechanical-Engineering/course-info.html#department-outcomes) lists all 11 POs and three PSOs, summarized from the [JJCET Mechanical Engineering department website](https://jjcet.ac.in/mechanical-engineering/). Department definitions are presented separately from the prescribed course mapping; no new departmental correlation is asserted.
+
 ## Assessment
 
 Continuous assessment: **100%** (quiz: 10%; assignments: 20%; internal examinations: 70%).
@@ -32,7 +49,7 @@ Continuous assessment: **100%** (quiz: 10%; assignments: 20%; internal examinati
 
 | Module | Phase 1 status |
 |---|---|
-| Course Information | Available — objective, syllabus, COs, mapping, assessment, references |
+| Course Information | Available — objective, syllabus, COs, mapping, department POs and PSOs, assessment, references |
 | Course Materials | Structure ready — notes and handout pending |
 | Learning Activities | Syllabus activities listed — detailed briefs and submissions pending |
 | Question Bank | Structure ready — questions pending |
@@ -75,7 +92,7 @@ Open `dist/index.html` in a browser, or run `python -m http.server 8000 --direct
 
 ## GitHub Pages
 
-The included deployment workflow publishes only `dist/`. To publish, enable GitHub Pages in repository **Settings → Pages → Source: GitHub Actions**, then run **Deploy Course Hub** from Actions. The workflow is initially manual to allow review before the first deployment.
+The included deployment workflow publishes only `dist/`. To publish, enable GitHub Pages in repository **Settings → Pages → Source: GitHub Actions**, then run **Deploy Course Hub** from Actions. The workflow is manual; run it again after updating the site files to publish the latest version.
 
 ## Content conventions
 
@@ -84,6 +101,10 @@ The included deployment workflow publishes only `dist/`. To publish, enable GitH
 - Cite standard designations and editions exactly; use official organization portals to verify current editions and applicability. Do not redistribute restricted standards text.
 - Do not put student rosters, marks, attendance records, passwords, API keys or submission data into this public repository.
 - Organization names and quoted purpose statements are used for teaching and reference. The course hub is independent and does not imply endorsement.
+
+## Prescribed and supplementary references
+
+The [course information page](https://sreearravind.github.io/ME25C10_Standards-in-Mechanical-Engineering/course-info.html#references) includes the five prescribed references. The [standards directory](https://sreearravind.github.io/ME25C10_Standards-in-Mechanical-Engineering/resources.html) includes the five syllabus e-resources and supplementary links to BIS, ISO, ASTM and ASME. The legacy BIS and Saunders links are retained but access was not confirmed.
 
 ## Organization references
 
